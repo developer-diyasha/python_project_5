@@ -1,0 +1,16 @@
+ID,Date,Category,Amount,Note
+1,2026-10-03,Food,420.00,Groceries
+2,2026-10-07,Transport,150.00,Auto rickshaw
+3,2026-10-12,Bills,1250.00,Electricity bill
+4,2026-10-18,Entertainment,600.00,Movie tickets
+5,2026-10-25,Shopping,2199.00,Shoes
+6,2026-11-02,Food,380.50,Dinner out
+7,2026-11-06,Health,520.00,Pharmacy
+8,2026-11-11,Education,1800.00,Online course
+9,2026-11-15,Transport,300.00,Metro card recharge
+10,2026-11-22,Bills,799.00,Internet bill
+11,2026-12-01,Food,450.75,Groceries
+12,2026-12-03,Transport,200.00,Cab
+13,2026-12-05,Bills,1180.00,Electricity bill
+14,2026-12-08,Entertainment,350.00,Streaming subscription
+15,2026-12-10,Other,250.00,Gift

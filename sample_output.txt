@@ -1,0 +1,221 @@
+$ python main.py
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9): 1
+
+--- Add expense ---
+Amount: 250
+
+Categories:
+  1. Food
+  2. Transport
+  3. Shopping
+  4. Bills
+  5. Health
+  6. Entertainment
+  7. Education
+  8. Other
+  (or type your own category name)
+Category: food
+Date (YYYY-MM-DD) [2026-12-12]: 2026-12-12
+Note (optional): lunch
+
+Added: Rs. 250.00 on Food (2026-12-12).
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9): 2
+
+--- All expenses ---
+
+  ID  Date        Category                Amount  Note
+------------------------------------------------------------------
+   9  2026-12-12  Food                Rs. 250.00  lunch
+   8  2026-12-12  Food                Rs. 250.00  lunch
+   7  2026-12-12  Food                Rs. 250.00  lunch
+   6  2026-12-12  Food                Rs. 250.00  lunch
+   5  2026-12-12  Food                Rs. 250.00  lunch
+   4  2026-12-12  Food                Rs. 250.00  Lunch
+   3  2026-12-12  Food                 Rs. 50.00  Bought snacks
+   2  2026-12-12  Food                Rs. 200.00  bought snacks
+------------------------------------------------------------------
+8 expense(s), total Rs. 1,750.00
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9): 3
+
+--- Filter expenses ---
+  1. By month
+  2. By category
+Choose 1 or 2: 1
+Month (YYYY-MM): 2026-12
+
+  ID  Date        Category                Amount  Note
+------------------------------------------------------------------
+   9  2026-12-12  Food                Rs. 250.00  lunch
+   8  2026-12-12  Food                Rs. 250.00  lunch
+   7  2026-12-12  Food                Rs. 250.00  lunch
+   6  2026-12-12  Food                Rs. 250.00  lunch
+   5  2026-12-12  Food                Rs. 250.00  lunch
+   4  2026-12-12  Food                Rs. 250.00  Lunch
+   3  2026-12-12  Food                 Rs. 50.00  Bought snacks
+   2  2026-12-12  Food                Rs. 200.00  bought snacks
+------------------------------------------------------------------
+8 expense(s), total Rs. 1,750.00
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9): 4
+
+--- Edit expense ---
+ID of the expense to edit: 
+Please enter a valid ID number.
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9): 4
+
+--- Edit expense ---
+ID of the expense to edit: 1
+No expense found with that ID.
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9): 5
+
+--- Delete expense ---
+ID of the expense to delete: 1
+No expense found with that ID.
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9): 4
+
+--- Edit expense ---
+ID of the expense to edit: 3
+
+Press Enter to keep a value. Type - to clear the note.
+
+Amount [50.00]: 
+
+Categories:
+  1. Food
+  2. Transport
+  3. Shopping
+  4. Bills
+  5. Health
+  6. Entertainment
+  7. Education
+  8. Other
+  (or type your own category name)
+Category [Food]: 
+Date (YYYY-MM-DD) [2026-12-12]: 
+Note (optional) [Bought snacks]: 
+Expense updated.
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9): 5
+
+--- Delete expense ---
+ID of the expense to delete: 3
+
+2026-12-12  Food  Rs. 50.00  Bought snacks
+Delete this expense permanently? (y/n): y
+Expense deleted.
+
+============================================
+         PERSONAL EXPENSE TRACKER
+============================================
+  1. Add expense
+  2. View all expenses
+  3. Filter expenses
+  4. Edit expense
+  5. Delete expense
+  6. Summary report
+  7. Set monthly budget
+  8. Export to CSV
+  9. Exit
+Choose an option (1-9):

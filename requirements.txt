@@ -1,0 +1,11 @@
+# Personal Expense Tracker
+#
+# No third-party packages are needed. The program and its tests use only
+# the Python standard library (Python 3.6 or newer).
+#
+# To run the program:   python main.py
+# To run the tests:     python -m unittest -v
+#
+# Optional: uncomment the line below if you prefer to run the tests with
+# pytest (then use:  pytest -v ).
+# pytest>=7.0
