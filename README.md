@@ -50,8 +50,9 @@ Open the project folder in your terminal (in VS Code: **File → Open Folder**, 
 python main.py
 ```
 
-On some systems you may need to use `python3` instead of `python`.
+On some systems you may need to use `python3` instead of `py
 ![Uploading image.png…]()
+
 
 
 ## How to Use
