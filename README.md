@@ -49,9 +49,11 @@ Open the project folder in your terminal (in VS Code: **File → Open Folder**, 
 ```bash
 python main.py
 ```
+<img width="662" height="862" alt="image" src="https://github.com/user-attachments/assets/c6cb0a95-8d5f-4c61-a3d4-4341ba93fa85" />
+
 
 On some systems you may need to use `python3` instead of `py
-![Uploading image.png…]()
+
 
 
 
